@@ -96,9 +96,9 @@ Incorrect predictions: 238
 
 The models directory contains:
 
-- product_classifier.joblib
-- tfidf_vectorizer.joblib
-- feature_scaler.joblib
+- product_classifier.pkl
+- tfidf_vectorizer.pkl
+- feature_scaler.pkl
 
 ## How to Run
 
